@@ -50,8 +50,8 @@ Open the .pbix file using Power BI Desktop.
 If you want to refresh or explore the raw data, download Sample - Superstore.csv from Kaggle and update the data source path in Power Query 
 
 
-​
-
+​Demo /screenshot:
+Example:(https://github.com/tanvishelke2/Retail-sales-dashboard/blob/main/Retail%20sales%20analysis.png)
 
 
 
